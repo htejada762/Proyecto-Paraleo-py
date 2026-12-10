@@ -1,0 +1,6 @@
+@"
+__pycache__/
+*.pyc
+resultados/*.npy
+.DS_Store
+"@ | Out-File -Encoding utf8 .gitignore
